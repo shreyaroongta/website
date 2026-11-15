@@ -2,6 +2,77 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
+import { withBase } from '../../lib/paths';
 const projects = (await getCollection('projects', ({data}) => !data.draft)).sort((a,b)=>(b.data.date?.valueOf()||0)-(a.data.date?.valueOf()||0));
+
+const artifacts = [
+  {
+    number: '01',
+    category: 'eLearning Challenge · Module 2',
+    title: 'Grow Your First Money Plant in a Pot',
+    subtitle: 'Articulate Rise 360 microlearning course',
+    description: 'I designed and developed Grow Your First Money Plant in a Pot, a 10-minute microlearning course in Articulate Rise 360 for first-time plant owners. My goal was to help beginners grow a money plant (pothos) with confidence by covering what the plant needs, how to plant it step by step, and how to avoid the most common mistake: overwatering. I organized the course into six short lessons and chose each block for its purpose. Flip cards introduce the four essentials (light, water, soil, pot), a process block walks learners through five planting steps, and an accordion explains the signs of overwatering and how to fix it. A four-question knowledge check with a 75% passing score must be passed before the final lesson. This project strengthened my skills in chunking content, writing in plain, learner-friendly language, and matching interactions to learning goals.',
+    tools: ['Articulate Rise 360'],
+    image: 'portfolio/rise-thumb.jpg',
+    alt: 'Rise lesson titled “What your plants need to grow” with four flip cards showing light, water, soil, and a pot',
+    href: 'https://share.articulate.com/ggRSS12fVdEn2nlPA1fTu',
+    linkText: 'View the Rise course',
+  },
+  {
+    number: '02',
+    category: 'eLearning Challenge · Module 3',
+    title: 'Grow Your First Money Plant in a Pot',
+    subtitle: 'Articulate Storyline 360 interaction',
+    description: 'I designed and developed an interactive Articulate Storyline 360 module that turns the same money plant content into a click-to-explore experience. On the Plant Care Basics slide, learners select Light, Water, Soil, and Pot buttons to reveal care tips. On the Troubleshoot Your Plant slide, they choose a common problem (yellow leaves, drooping leaves, or brown tips) to learn its cause and fix. I finished with multiple-choice knowledge-check questions on watering and plant care, followed by a conclusion slide. I used triggers and layers to reveal content on demand, and built quiz slides that require an answer before learners can move on. This project helped me practice learner-controlled navigation and designing interactions that let beginners explore at their own pace.',
+    tools: ['Articulate Storyline 360', 'Review 360'],
+    image: 'portfolio/storyline-thumb.jpg',
+    alt: 'Storyline title slide reading “Grow Your First Money Plant in a Pot” with a Let’s Get Planting button and a small plant in a white pot',
+    href: 'https://360.articulate.com/review/content/a320c883-b95a-4121-bdc8-157d0bc27567/review',
+    linkText: 'View the Storyline project',
+  },
+  {
+    number: '03',
+    category: 'eLearning Prototype · Module 3',
+    title: 'eLearning Prototype Style Guide',
+    subtitle: 'Visual and navigation standards for a Rise 360 prototype',
+    description: 'I created an eLearning Prototype Style Guide that sets the visual and navigation standards for the Articulate Rise 360 prototype I am developing as my final course project, so every lesson looks and behaves consistently. Working from a Rise 360 theme customization template in Google Docs, I defined the course layout, sidebar navigation (with restricted navigation, search, and a circular progress indicator), button and label settings, and the Poppins font pair. I also built a custom five-color palette (Deep Teal, Marigold, Charcoal, Warm Cream, and Teal Mist) and gave each color a specific job, such as teal for buttons and headings and Teal Mist for practice activities. I checked the contrast ratio of every text and background pairing to support readability. This project taught me to make intentional, documented design decisions before building, so that a developer or teammate could apply them consistently.',
+    tools: ['Articulate Rise 360', 'Google Docs'],
+    image: 'portfolio/style-guide-thumb.jpg',
+    alt: 'Style guide page showing Rise 360 lesson header and color settings beside a custom palette with contrast ratios',
+    href: withBase('portfolio/sethi-elearning-style-guide.pdf'),
+    linkText: 'View the style guide (PDF)',
+  },
+];
 ---
-<BaseLayout title="Projects" description="Learning-design case studies and projects by Shreya Sethi."><header class="page-hero"><div class="shell narrow"><p class="eyebrow">Projects</p><h1>Learning through the work</h1><p class="lede">This collection will trace not just what I make, but how I understand a challenge, design for learners, and reflect on the result.</p></div></header><section class="section shell">{projects.length ? <div class="project-grid">{projects.map(project => <ProjectCard slug={project.id.replace(/\.(md|mdx)$/,'')} {...project.data}/>)}</div> : <div class="empty-state"><span aria-hidden="true">01—</span><h2>The first case studies are taking shape.</h2><p>Selected case studies and learning-design projects will be added throughout my MSLDT journey. Future work will include its context, design process, solution, outcome, and reflection.</p></div>}</section></BaseLayout>
+<BaseLayout title="Portfolio" description="Instructional design and eLearning portfolio by Shreya Sethi, featuring Articulate Rise 360 and Storyline 360 projects and eLearning prototype design documents.">
+  <header class="page-hero"><div class="shell narrow"><p class="eyebrow">ID Portfolio</p><h1>Learning through the work</h1><p class="lede">These pieces come from my multimedia and eLearning design work in the MSLDT program. Two of them follow one beginner-friendly topic, growing a money plant, built in two different authoring tools. The others document the planning behind the prototype I am developing for my final project.</p></div></header>
+  <section class="section shell" aria-label="Portfolio artifacts">
+    <ol class="artifact-list">
+      {artifacts.map(item => (
+        <li class="artifact">
+          <a class="artifact-thumb" href={item.href} target="_blank" rel="noopener"><img src={withBase(item.image)} width="960" height="600" alt={item.alt} loading="lazy"/><span class="visually-hidden">{item.linkText} (opens in a new tab)</span></a>
+          <div class="artifact-copy">
+            <p class="artifact-number" aria-hidden="true">{item.number}—</p>
+            <p class="eyebrow">{item.category}</p>
+            <h2>{item.title}</h2>
+            <p class="artifact-subtitle">{item.subtitle}</p>
+            <p>{item.description}</p>
+            <ul class="tool-tags" aria-label="Tools used">{item.tools.map(tool => <li>{tool}</li>)}</ul>
+            <a class="button" href={item.href} target="_blank" rel="noopener">{item.linkText} <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </li>
+      ))}
+      <li class="artifact artifact--pending">
+        <div class="artifact-thumb artifact-thumb--empty" aria-hidden="true"><span>04</span></div>
+        <div class="artifact-copy">
+          <p class="artifact-number" aria-hidden="true">04—</p>
+          <p class="eyebrow">eLearning Prototype · Module 4</p>
+          <h2>eLearning Prototype Storyboard</h2>
+          <p class="artifact-subtitle">In progress</p>
+          <p>The storyboard for my final project prototype is in progress and will be added here when it is complete.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+  {projects.length > 0 && <section class="section shell" aria-labelledby="case-studies"><h2 id="case-studies" class="section-heading">Case studies</h2><div class="project-grid">{projects.map(project => <ProjectCard slug={project.id.replace(/\.(md|mdx)$/,'')} {...project.data}/>)}</div></section>}
+</BaseLayout>
