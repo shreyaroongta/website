@@ -7,7 +7,7 @@ const active = (href:string) => href === '' ? pathname === withBase('') : pathna
 <header class="site-header">
   <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="nav-wrap shell">
-    <a class="brand" href={withBase('')} aria-label="Shreya Roongta, home"><span aria-hidden="true">SR</span><strong>Shreya Roongta</strong></a>
+    <a class="brand" href={withBase('')} aria-label="Shreya Sethi, home"><span aria-hidden="true">SS</span><strong>Shreya Sethi</strong></a>
     <nav aria-label="Primary navigation"><ul>{links.map(link => <li><a href={withBase(link.href)} aria-current={active(link.href) ? 'page' : undefined}>{link.label}</a></li>)}</ul></nav>
   </div>
 </header>

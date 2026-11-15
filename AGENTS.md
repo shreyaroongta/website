@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository contains Shreya Roongta's professional Learning Design and
+This repository contains Shreya Sethi's professional Learning Design and
 Technology portfolio. It supports her graduate work and should remain useful as
 a long-term professional portfolio.
 

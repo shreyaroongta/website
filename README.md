@@ -1,6 +1,6 @@
-# Shreya Roongta — Learning Design Portfolio
+# Shreya Sethi — Learning Design Portfolio
 
-A static professional portfolio for Shreya Roongta, a graduate student in Learning Design and Technology. It is designed to grow with case studies in instructional design, curriculum development, and educational technology.
+A static professional portfolio for Shreya Sethi, a graduate student in Learning Design and Technology. It is designed to grow with case studies in instructional design, curriculum development, and educational technology.
 
 ## Stack and local development
 
