@@ -42,6 +42,18 @@ const artifacts = [
     href: withBase('portfolio/sethi-elearning-style-guide.pdf'),
     linkText: 'View the style guide (PDF)',
   },
+  {
+    number: '04',
+    category: 'eLearning Prototype · Module 4',
+    title: 'eLearning Prototype Storyboard',
+    subtitle: 'Written and visual storyboard for a Rise 360 prototype',
+    description: 'I created a written and visual storyboard for Practical Learning That Fits Your Lesson, the Articulate Rise 360 prototype I am developing for Grades 1–5 teachers at The Chintels School as my final course project. Using a Rise 360 storyboard template, I planned the cover page, an introduction lesson, a first content lesson on practical activities, teacher demonstrations, and written practice, and a course summary. For each block, I documented the block type, style, settings, images and captions, all on-screen text and narration, and how learners move through the course. I also recorded a multimedia decision for every block, applying principles such as segmenting, coherence, and redundancy to manage cognitive load. This project taught me to turn an instructional design document into a clear blueprint that a developer could build from.',
+    tools: ['Rise 360 storyboard template', 'Google Docs', 'Articulate Rise 360 (planned build)'],
+    image: 'portfolio/storyboard-thumb.jpg',
+    alt: 'Storyboard page for Lesson 1 showing an Image block table with lesson title, block number, style options, image description, caption, and settings',
+    href: withBase('portfolio/sethi-rise-storyboard.pdf'),
+    linkText: 'View the storyboard (PDF)',
+  },
 ];
 ---
 <BaseLayout title="Portfolio" description="Instructional design and eLearning portfolio by Shreya Sethi, featuring Articulate Rise 360 and Storyline 360 projects and eLearning prototype design documents.">
@@ -62,16 +74,6 @@ const artifacts = [
           </div>
         </li>
       ))}
-      <li class="artifact artifact--pending">
-        <div class="artifact-thumb artifact-thumb--empty" aria-hidden="true"><span>04</span></div>
-        <div class="artifact-copy">
-          <p class="artifact-number" aria-hidden="true">04—</p>
-          <p class="eyebrow">eLearning Prototype · Module 4</p>
-          <h2>eLearning Prototype Storyboard</h2>
-          <p class="artifact-subtitle">In progress</p>
-          <p>The storyboard for my final project prototype is in progress and will be added here when it is complete.</p>
-        </div>
-      </li>
     </ol>
   </section>
   {projects.length > 0 && <section class="section shell" aria-labelledby="case-studies"><h2 id="case-studies" class="section-heading">Case studies</h2><div class="project-grid">{projects.map(project => <ProjectCard slug={project.id.replace(/\.(md|mdx)$/,'')} {...project.data}/>)}</div></section>}
