@@ -54,10 +54,34 @@ const artifacts = [
     href: withBase('portfolio/sethi-rise-storyboard.pdf'),
     linkText: 'View the storyboard (PDF)',
   },
+  {
+    number: '05',
+    category: 'eLearning Prototype · Module 5',
+    title: 'Choosing Practical Learning: Two Classroom Scenarios',
+    subtitle: 'Branching scenarios in Articulate Rise 360',
+    description: 'I designed and built two branching scenarios in Articulate Rise 360 for Grades 2–5 teachers at The Chintels School, as part of my eLearning prototype, Practical Learning That Fits Your Lesson. I chose each scenario approach to match a decision teachers make every day. In the first, a Decision-Point scenario, the learner plays Meghna, a teacher visiting three classrooms during peer-observation week, and decides whether each moment is a practical learning activity, a teacher demonstration, or written practice. In the second, a Problem-Solving scenario, the learner helps her colleague Shraddha choose and adapt an activity for a 35-minute Grade 3 lesson with 38 students, using five planning criteria. I wrote feedback for every choice so learners see why an answer works or does not, and can try again. This project taught me to turn real classroom constraints into realistic practice with meaningful consequences.',
+    tools: ['Articulate Rise 360', 'Scenario block'],
+    image: 'portfolio/scenarios-thumb.jpg',
+    alt: 'Rise scenario titled Peer Observation Week, with a teacher character standing in a school hallway beside the scenario instructions',
+    href: 'https://share.articulate.com/xBsqw1orRCyN3xTJ4_ykq',
+    linkText: 'View the scenarios',
+  },
+  {
+    number: '06',
+    category: 'eLearning Prototype · Module 6',
+    title: 'Learner Assessments',
+    subtitle: 'Formative and summative assessments in Articulate Rise 360',
+    description: 'I created a formative and a summative assessment in Articulate Rise 360 for my eLearning prototype, Practical Learning That Fits Your Lesson. The course opens with its two learning objectives. The formative check gives teachers three ungraded practice questions with feedback. The final assessment has ten questions that mix multiple choice, multiple response, matching, fill-in-the-blank, and true/false items. It ends with a three-question scenario in which Meghna plans her Grade 4 perimeter and area lessons. I aligned each item to an objective and a level of Bloom’s Taxonomy, moving from classifying classroom moments to recommending and adapting activities. I wrote instructive feedback that explains why each answer is right or wrong, and set an 80% passing score with limited attempts and a results page. This project strengthened my skills in writing clear questions, plausible distractors, and feedback that teaches.',
+    tools: ['Articulate Rise 360', 'Quiz lesson', 'Knowledge Check blocks'],
+    image: 'portfolio/assessments-thumb.jpg',
+    alt: 'Rise final assessment showing question 1 of 10, asking learners to classify students sorting leaves, with three answer choices',
+    href: 'https://share.articulate.com/4AP6kQB6bZxJBQrT2mQed',
+    linkText: 'View the assessments',
+  },
 ];
 ---
 <BaseLayout title="Portfolio" description="Instructional design and eLearning portfolio by Shreya Sethi, featuring Articulate Rise 360 and Storyline 360 projects and eLearning prototype design documents.">
-  <header class="page-hero"><div class="shell narrow"><p class="eyebrow">ID Portfolio</p><h1>Learning through the work</h1><p class="lede">These pieces come from my multimedia and eLearning design work in the MSLDT program. Two of them follow one beginner-friendly topic, growing a money plant, built in two different authoring tools. The others document the planning behind the prototype I am developing for my final project.</p></div></header>
+  <header class="page-hero"><div class="shell narrow"><p class="eyebrow">ID Portfolio</p><h1>Learning through the work</h1><p class="lede">These pieces come from my multimedia and eLearning design work in the MSLDT program. Two of them follow one beginner-friendly topic, growing a money plant, built in two different authoring tools. The rest trace the eLearning prototype I am developing for teachers, from its style guide and storyboard to its scenarios and assessments.</p></div></header>
   <section class="section shell" aria-label="Portfolio artifacts">
     <ol class="artifact-list">
       {artifacts.map(item => (
