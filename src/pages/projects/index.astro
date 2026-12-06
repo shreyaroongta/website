@@ -78,10 +78,22 @@ const artifacts = [
     href: 'https://share.articulate.com/4AP6kQB6bZxJBQrT2mQed',
     linkText: 'View the assessments',
   },
+  {
+    number: '07',
+    category: 'eLearning Prototype · Module 6 · Student’s Choice',
+    title: '5-Check Activity Planner',
+    subtitle: 'One-page job aid for planning practical activities',
+    description: 'I designed a one-page job aid in Canva that helps Grades 2–5 teachers at The Chintels School decide whether a practical activity is ready to use in their lesson. It supports the second learning objective of my eLearning prototype: recommending the activity that meets all five planning criteria. Teachers work through five short questions, one for each criterion: does the activity match the learning objective, connect to the syllabus, suit the grade level, fit the lesson time, and use available low-cost materials? A decision box at the bottom tells them to use the activity if every answer is yes, or to adapt it by shortening the activity, swapping the materials, or changing the grouping. I kept the layout simple, with one icon and one question per row, and used my course style guide colors and fonts so the job aid matches the prototype. Teachers can download it from the end of my Rise scenario lesson. This project taught me to cut content down to only what a busy teacher needs at the moment of planning.',
+    tools: ['Canva', 'Articulate Rise 360 (attachment block)'],
+    image: 'portfolio/job-aid-thumb.jpg',
+    alt: 'Top of the 5-Check Activity Planner job aid, with a deep teal title banner and numbered rows for matching the learning objective, connecting to the syllabus, and suiting the grade level',
+    href: withBase('portfolio/5-Check_Activity_Planner_Sethi.pdf'),
+    linkText: 'View the job aid (PDF)',
+  },
 ];
 ---
 <BaseLayout title="Portfolio" description="Instructional design and eLearning portfolio by Shreya Sethi, featuring Articulate Rise 360 and Storyline 360 projects and eLearning prototype design documents.">
-  <header class="page-hero"><div class="shell narrow"><p class="eyebrow">ID Portfolio</p><h1>Learning through the work</h1><p class="lede">These pieces come from my multimedia and eLearning design work in the MSLDT program. Two of them follow one beginner-friendly topic, growing a money plant, built in two different authoring tools. The rest trace the eLearning prototype I am developing for teachers, from its style guide and storyboard to its scenarios and assessments.</p></div></header>
+  <header class="page-hero"><div class="shell narrow"><p class="eyebrow">ID Portfolio</p><h1>Learning through the work</h1><p class="lede">These pieces come from my multimedia and eLearning design work in the MSLDT program. Two of them follow one beginner-friendly topic, growing a money plant, built in two different authoring tools. The rest trace the eLearning prototype I am developing for teachers, from its style guide and storyboard to its scenarios, assessments, and job aid.</p></div></header>
   <section class="section shell" aria-label="Portfolio artifacts">
     <ol class="artifact-list">
       {artifacts.map(item => (
