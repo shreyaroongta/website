@@ -90,10 +90,22 @@ const artifacts = [
     href: withBase('portfolio/5-Check_Activity_Planner_Sethi.pdf'),
     linkText: 'View the job aid (PDF)',
   },
+  {
+    number: '08',
+    category: 'eLearning Prototype',
+    title: 'Practical Learning That Fits Your Lesson',
+    subtitle: 'Complete eLearning course in Articulate Rise 360',
+    description: 'I designed and built a complete eLearning course in Articulate Rise 360 for Grades 1–5 teachers at The Chintels School. It helps teachers recognize practical learning and choose activities that fit their learning objective, syllabus, grade level, lesson time, and available materials. The course has a welcome lesson with clear objectives, three content lessons, a 10-question final assessment, and a course summary. Teachers explore three kinds of learning experiences through tabs, flashcards, and a sorting activity, then work through a five-criteria accordion and a worked example. They practise in two branching scenarios and can download a one-page job aid. Each content lesson ends with a knowledge check and a short summary, and every question gives feedback that explains why an answer is right or wrong. I applied my style guide throughout and kept navigation open, so teachers can move through the course in any order. To finish, I ran a quality assurance check, tracked each issue with dates, and fixed what I found. This project brought together everything I learned about aligning objectives, activities, and assessments in one learner-centered course.',
+    tools: ['Articulate Rise 360', 'Scenario block', 'Quiz lesson', 'Canva'],
+    image: 'portfolio/prototype-thumb.jpg',
+    alt: 'Cover page of the Practical Learning That Fits Your Lesson course, with a deep teal title panel beside a photo of a teacher and students in a classroom',
+    href: 'https://share.articulate.com/v52J5rEjJOxV36sqQa3bO',
+    linkText: 'View the course',
+  },
 ];
 ---
 <BaseLayout title="Portfolio" description="Instructional design and eLearning portfolio by Shreya Sethi, featuring Articulate Rise 360 and Storyline 360 projects and eLearning prototype design documents.">
-  <header class="page-hero"><div class="shell narrow"><p class="eyebrow">ID Portfolio</p><h1>Learning through the work</h1><p class="lede">These pieces come from my multimedia and eLearning design work in the MSLDT program. Two of them follow one beginner-friendly topic, growing a money plant, built in two different authoring tools. The rest trace the eLearning prototype I am developing for teachers, from its style guide and storyboard to its scenarios, assessments, and job aid.</p></div></header>
+  <header class="page-hero"><div class="shell narrow"><p class="eyebrow">ID Portfolio</p><h1>Learning through the work</h1><p class="lede">These pieces come from my multimedia and eLearning design work in the MSLDT program. Two of them follow one beginner-friendly topic, growing a money plant, built in two different authoring tools. The rest trace the eLearning prototype I am developing for teachers, from its style guide and storyboard to its scenarios, assessments, job aid, and the finished course.</p></div></header>
   <section class="section shell" aria-label="Portfolio artifacts">
     <ol class="artifact-list">
       {artifacts.map(item => (
